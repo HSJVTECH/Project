@@ -1,5 +1,4 @@
 import React from 'react';
-import { motion } from 'framer-motion';
 import { HiOutlineLightBulb, HiOutlineGlobe, HiOutlineUserGroup, HiOutlineEmojiHappy } from 'react-icons/hi';
 import { STATISTICS } from '../utils/constants';
 import AnimatedCounter from '../components/ui/AnimatedCounter';

@@ -8,10 +8,9 @@ import * as THREE from 'three';
 function Stars({ count = 3000 }) {
   const pointsRef = useRef();
 
-  const [positions, sizes, opacities] = useMemo(() => {
+  const [positions, sizes] = useMemo(() => {
     const positions = new Float32Array(count * 3);
     const sizes = new Float32Array(count);
-    const opacities = new Float32Array(count);
 
     for (let i = 0; i < count; i++) {
       const i3 = i * 3;
@@ -25,10 +24,9 @@ function Stars({ count = 3000 }) {
       positions[i3 + 2] = r * Math.cos(phi);
 
       sizes[i] = 0.02 + Math.random() * 0.08;
-      opacities[i] = 0.3 + Math.random() * 0.7;
     }
 
-    return [positions, sizes, opacities];
+    return [positions, sizes];
   }, [count]);
 
   // Custom shader-like blinking via material opacity animation

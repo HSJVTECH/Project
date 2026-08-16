@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef, useCallback } from 'react';
+import { useState, useEffect, useRef, useMemo } from 'react';
 import { throttle } from '../utils/helpers';
 
 /**
@@ -11,19 +11,20 @@ export default function useMousePosition() {
   const [normalized, setNormalized] = useState({ x: 0, y: 0 });
   const frameRef = useRef(null);
 
-  const handleMove = useCallback(
-    throttle((clientX, clientY) => {
-      // Cancel any pending rAF
-      if (frameRef.current) cancelAnimationFrame(frameRef.current);
+  const handleMove = useMemo(
+    () =>
+      throttle((clientX, clientY) => {
+        // Cancel any pending rAF
+        if (frameRef.current) cancelAnimationFrame(frameRef.current);
 
-      frameRef.current = requestAnimationFrame(() => {
-        setPosition({ x: clientX, y: clientY });
-        setNormalized({
-          x: (clientX / window.innerWidth) * 2 - 1,
-          y: -(clientY / window.innerHeight) * 2 + 1,
+        frameRef.current = requestAnimationFrame(() => {
+          setPosition({ x: clientX, y: clientY });
+          setNormalized({
+            x: (clientX / window.innerWidth) * 2 - 1,
+            y: -(clientY / window.innerHeight) * 2 + 1,
+          });
         });
-      });
-    }, 16), // ~60fps throttle
+      }, 16), // ~60fps throttle
     []
   );
 

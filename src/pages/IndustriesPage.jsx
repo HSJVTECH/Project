@@ -5,7 +5,6 @@ import SectionHeading from '../components/ui/SectionHeading';
 import ScrollReveal from '../components/ui/ScrollReveal';
 import Card from '../components/ui/Card';
 import Badge from '../components/ui/Badge';
-import { INDUSTRIES } from '../utils/constants';
 
 export default function IndustriesPage() {
   return (

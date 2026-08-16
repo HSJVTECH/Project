@@ -3,12 +3,10 @@ import { Link } from 'react-router-dom';
 import {
   HiOutlineDatabase,
   HiOutlineClipboardList,
-  HiOutlineLogout,
   HiOutlinePlus,
   HiOutlineTrash,
-  HiOutlinePencilAlt,
 } from 'react-icons/hi';
-import { getProducts, addProduct, updateProduct, deleteProduct } from '../../firebase/firestore';
+import { getProducts, addProduct, deleteProduct } from '../../firebase/firestore';
 import Card from '../../components/ui/Card';
 import Badge from '../../components/ui/Badge';
 import Button from '../../components/ui/Button';
@@ -57,7 +55,7 @@ export default function AdminProducts() {
     e.preventDefault();
     setLoading(true);
 
-    const { id, error } = await addProduct({
+    const { error } = await addProduct({
       ...newProduct,
       items: [newProduct.name], // map cas or specification items list
     });

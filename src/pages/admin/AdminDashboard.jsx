@@ -2,10 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import {
   HiOutlineDatabase,
-  HiOutlineUserGroup,
-  HiOutlineMailOpen,
   HiOutlineLogout,
-  HiOutlineCog,
   HiOutlineClipboardList,
 } from 'react-icons/hi';
 import { listenToContacts, updateContactStatus, deleteContact } from '../../firebase/firestore';

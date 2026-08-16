@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { cn } from '../../utils/helpers';
 import Badge from './Badge';
-import { headingContainerVariants, headingLineVariant, staggerItem } from '../../animations/variants';
+import { headingContainerVariants, staggerItem } from '../../animations/variants';
 
 /**
  * SectionHeading - Reusable section title component matching Tesla/Apple premium aesthetics
@@ -20,12 +20,6 @@ export default function SectionHeading({
     left: 'text-left items-start',
     center: 'text-center items-center',
     right: 'text-right items-end',
-  };
-
-  const lineAlignmentClasses = {
-    left: 'left-0 origin-left',
-    center: 'left-1/2 -translate-x-1/2 origin-center',
-    right: 'right-0 origin-right',
   };
 
   return (

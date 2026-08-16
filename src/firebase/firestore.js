@@ -16,10 +16,8 @@ import {
   where,
   orderBy,
   limit,
-  startAfter,
   serverTimestamp,
   onSnapshot,
-  Timestamp,
 } from 'firebase/firestore';
 import { db } from './firebase';
 

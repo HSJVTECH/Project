@@ -12,7 +12,6 @@ import { INDUSTRIES } from '../utils/constants';
 import SectionHeading from '../components/ui/SectionHeading';
 import Card from '../components/ui/Card';
 import Badge from '../components/ui/Badge';
-import ScrollReveal from '../components/ui/ScrollReveal';
 
 export default function IndustriesSection() {
   const [activeTab, setActiveTab] = useState(INDUSTRIES[0].id);

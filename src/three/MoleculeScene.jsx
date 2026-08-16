@@ -1,6 +1,6 @@
-import React, { useRef, useMemo, Suspense, useCallback } from 'react';
+import React, { useRef, useMemo, Suspense } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
-import { OrbitControls, Sphere, MeshDistortMaterial, Float, Trail } from '@react-three/drei';
+import { MeshDistortMaterial, Float } from '@react-three/drei';
 import * as THREE from 'three';
 import useMousePosition from '../hooks/useMousePosition';
 

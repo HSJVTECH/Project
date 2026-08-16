@@ -4,8 +4,6 @@ import ServicesSection from '../sections/ServicesSection';
 import SectionHeading from '../components/ui/SectionHeading';
 import ScrollReveal from '../components/ui/ScrollReveal';
 import Card from '../components/ui/Card';
-import Badge from '../components/ui/Badge';
-import { SERVICES } from '../utils/constants';
 
 export default function ServicesPage() {
   return (

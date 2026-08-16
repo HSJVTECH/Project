@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
-import { motion } from 'framer-motion';
 import { HiOutlineMail, HiOutlinePhone, HiOutlineLocationMarker } from 'react-icons/hi';
 import { COMPANY } from '../utils/constants';
-import { submitContactForm, subscribeNewsletter } from '../firebase/firestore';
+import { submitContactForm } from '../firebase/firestore';
 import SectionHeading from '../components/ui/SectionHeading';
 import Card from '../components/ui/Card';
 import Button from '../components/ui/Button';
@@ -44,7 +43,7 @@ export default function ContactSection() {
     setLoading(true);
     setStatus(null);
 
-    const { id, error } = await submitContactForm(formData);
+    const { error } = await submitContactForm(formData);
     setLoading(false);
     if (error) {
       setStatus('error');

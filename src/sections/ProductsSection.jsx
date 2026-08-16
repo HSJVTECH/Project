@@ -5,7 +5,6 @@ import { PRODUCTS } from '../utils/constants';
 import SectionHeading from '../components/ui/SectionHeading';
 import Card from '../components/ui/Card';
 import Badge from '../components/ui/Badge';
-import ScrollReveal from '../components/ui/ScrollReveal';
 
 export default function ProductsSection() {
   const [selectedCategory, setSelectedCategory] = useState('All');

@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { FaLinkedinIn, FaTwitter, FaFacebookF, FaInstagram, FaArrowUp } from 'react-icons/fa';
 import { COMPANY, FOOTER_LINKS } from '../../utils/constants';
-import { cn, scrollToTop, isValidEmail } from '../../utils/helpers';
+import { scrollToTop, isValidEmail } from '../../utils/helpers';
 import { subscribeNewsletter } from '../../firebase/firestore';
 import Button from '../ui/Button';
 

@@ -1,4 +1,4 @@
-import React, { useRef, useMemo, useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { GLOBAL_NODES } from '../utils/constants';
 
@@ -11,11 +11,6 @@ import { GLOBAL_NODES } from '../utils/constants';
 //  CONNECTION LINE BETWEEN TWO NODES
 // ─────────────────────────────────────────────
 function ConnectionLine({ from, to, delay = 0, color = '#00D4FF' }) {
-  const x1 = `${from.x}%`;
-  const y1 = `${from.y}%`;
-  const x2 = `${to.x}%`;
-  const y2 = `${to.y}%`;
-
   // Bezier control point (arc upward)
   const midX = (from.x + to.x) / 2;
   const midY = Math.min(from.y, to.y) - 10;

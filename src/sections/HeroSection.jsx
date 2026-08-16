@@ -1,7 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { HiArrowRight } from 'react-icons/hi';
-import { COMPANY } from '../utils/constants';
 import Button from '../components/ui/Button';
 import MagneticButton from '../components/ui/MagneticButton';
 import MoleculeScene from '../three/MoleculeScene';

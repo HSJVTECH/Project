@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import {
   HiOutlineDatabase,
   HiOutlineClipboardList,
-  HiOutlineMail,
   HiOutlineTrash,
 } from 'react-icons/hi';
 import { getContacts, deleteContact } from '../../firebase/firestore';
